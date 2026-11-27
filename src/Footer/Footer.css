@@ -1,0 +1,121 @@
+.footer {
+  border-top: 1px solid #262626;
+}
+.brand-letter {
+  width: 45px;
+  height: 45px;
+  background-image: linear-gradient(to right bottom, #ff6900 0%, #f54900 100%);
+  border-radius: 12px;
+  font-size: 20px;
+  box-shadow: #f973164d 0px 4px 20px;
+}
+.brand-logo span {
+  font-size: 20px;
+  font-weight: 700;
+}
+.footer .descripe {
+font-size: 14px;
+  color: var(--text-secondary);
+
+}
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  color: var(--text-secondary);
+  border: 1px solid #262626;
+  border-radius: 12px;
+  font-size: 20px;
+  background-color: #161616;
+  transition: all 0.3s;
+}
+.social-links a:hover {
+  color: var(--color-white);
+  background-color: var(--color-orange);
+  border: 1px solid transparent;
+  transform: scale(1.1);
+}
+.links-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+.links-title span {
+  width: 32px;
+  height: 2px;
+  background-image: linear-gradient(to right, #ff6900 0%, #f0b100 100%);
+}
+.footer ul li {
+  transition: transform 0.3s;
+}
+.footer ul li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  transition: all .3s;
+}
+.footer ul li a i {
+  font-size: 11px;
+  opacity: 0;
+  transform: translateX(6px);
+  transition: all 0.3s;
+}
+
+.footer form .form-email {
+  background-color: #161616;
+  color: var(--color-white);
+  border: 1px solid #262626;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.footer form .form-email::placeholder {
+  color: #6b7280;
+}
+
+.footer form .form-email:focus {
+  border-color: var(--color-orange);
+}
+
+.footer form .form-submit {
+  background-color: var(--color-orange, #f97316);
+  color: var(--color-white, #ffffff);
+  border: none;
+  border-radius: 999px;
+  padding: 15px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.footer form .form-submit:hover {
+  transform: translateY(-3px);
+}
+.footer-bottom {
+  border-top: 1px solid #262626;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.footer-bottom i {
+  color: var(--color-orange);
+  margin: 0 2px;
+}
+
+.footer-bottom a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all .3s;
+}
+
+.footer-bottom a:hover {
+  color: var(--color-orange);
+}

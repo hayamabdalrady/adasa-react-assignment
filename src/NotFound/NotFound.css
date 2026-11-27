@@ -1,0 +1,102 @@
+.not-found-section {
+  min-height: 100vh;
+  background-color: #0d0d0d;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 55px 55px;
+  color: #ffffff;
+  padding: 60px 15px;
+}
+.not-found-content {
+  max-width: 520px;
+}
+.error-code {
+  font-size: 140px;
+  font-weight: 900;
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(
+    to right,
+    #ff6900 0%,
+    #f0b100 50%,
+    #ff6900 100%
+  );
+}
+.sad-icon {
+  width: 115px;
+  height: 115px;
+}
+.sad-circle {
+  width: 105px;
+  height: 105px;
+  background: linear-gradient(to right bottom, #ff690033 0%, #f0b10033 100%);
+  border: 1px solid #ff69004d;
+  font-size: 42px;
+  color: var(--color-orange);
+}
+.dot-orange {
+  position: absolute;
+  top: 2px;
+  right: -10px;
+  width: 18px;
+  height: 18px;
+  background-color: var(--color-orange);
+  border-radius: 5px;
+  transform: rotate(12deg);
+}
+.dot-yellow {
+  position: absolute;
+  bottom: -4px;
+  left: -5px;
+  width: 15px;
+  height: 15px;
+  background-color: #f0b100;
+  border-radius: 50%;
+}
+.error-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-white);
+}
+.error-desc {
+  font-size: 18px;
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.btn-home,
+.btn-articles {
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.btn-home {
+  background-image: linear-gradient(135deg, #f97316, #ea580c);
+  color: var(--color-white);
+}
+.btn-home:hover {
+  transform: translateY(-2px);
+}
+.btn-articles {
+  color: var(--color-white);
+  border: 1px solid #2a2a2a;
+}
+.btn-articles:hover {
+    background-color: var(--background);
+  color: var(--color-orange);
+  border-color: var(--color-orange);
+}
+.helpful-links {
+  border-top: 1px solid #1f1f1f;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.helpful-links a {
+ color: var(--color-orange);
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.helpful-links a:hover {
+  color: #ff8904;
+  text-decoration: underline;
+}

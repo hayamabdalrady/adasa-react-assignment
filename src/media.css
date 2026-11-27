@@ -1,0 +1,153 @@
+/* sm */
+@media screen and (min-width: 640px) {
+    /* Home */
+    .newsletter-input {
+    width: auto !important;
+    flex: 1 !important;
+    min-width: 0 !important;
+  }
+  .newsletter-btn {
+    width: auto !important;
+  }
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+  /* Navbar */
+  .search-icon {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-secondary);
+    border: 1px solid transparent;
+    padding: 12px 14px;
+    cursor: pointer;
+  }
+  .search-icon:hover {
+    color: var(--color-orange);
+    background-color: #161616;
+    border: 1px solid #262626;
+    border-radius: 12px;
+  }
+  .navbar-nav {
+    border-radius: 60px !important;
+  }
+  .navbar-nav .nav-link:hover {
+    color: var(--color-white);
+  }
+  .navbar-nav .nav-link.active {
+    color: var(--color-white) !important;
+    border-color: transparent !important;
+    border-radius: 60px !important;
+    background-image: linear-gradient(to right, #ff6900 0%, #f54900 100%);
+  }
+  .start-read {
+    display: inline-block !important;
+    width: auto !important;
+  }
+  .start-read:hover {
+    transform: translateY(-3px);
+  }
+  /* Home */
+  .newsletter-box {
+  padding: 48px;
+}
+.newsletter-title {
+  font-size: 36px !important;
+}
+.hero-title {
+  font-size: 60px !important;
+}
+.hero-desc {
+  font-size: 24px !important;
+}
+.hero-actions {
+  margin-right: 120px;
+}
+.stat-number {
+  font-size: 30px !important;
+}
+.topics-title {
+  font-size: 48px !important;
+}
+.featured-heading {
+  font-size: 48px !important;
+}
+.featured-card-title {
+  font-size: 30px !important;
+}
+.featured-card {
+    grid-template-columns: 1fr 1fr !important;
+    direction: rtl;
+    min-height: 360px;
+  }
+  .featured-card-media {
+    height: auto;
+    min-height: 100%;
+  }
+  .featured-card-body {
+    padding: 32px;
+  }
+.latest-heading {
+  font-size: 48px !important;
+}
+/* Blog Page */
+.blog-title {
+  font-size: 60px !important;
+}
+.blog-desc {
+  font-size: 20px !important;
+}
+
+
+
+
+
+  /* Not Found Page */
+  .error-code {
+    font-size: 180px !important;
+  }
+  .error-title {
+  font-size: 30px !important;
+}
+
+}
+
+/* lg */
+@media screen and (min-width: 1024px) {
+  /* Home */
+  .newsletter-box {
+  padding: 64px;
+}
+.hero-title {
+  font-size: 72px !important;
+}
+  
+ .topics-title {
+  font-size: 60px !important;
+} 
+.featured-heading {
+  font-size: 60px !important;
+}
+.latest-heading {
+  font-size: 60px !important;
+}
+  
+    /* Footer */
+  .footer ul li:hover a {
+    color: var(--color-orange);
+    transform: translateX(-8px);
+  }
+  .footer ul li:hover a i {
+    opacity: 1;
+    color: var(--color-orange, #f97316);
+    transform: translateX(0);
+  }
+}
+
+/* xl */
+@media screen and (min-width: 1280px) {
+}
+
+/* xxl */
+@media screen and (min-width: 1536px) {
+}

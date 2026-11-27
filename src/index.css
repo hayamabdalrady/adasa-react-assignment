@@ -1,0 +1,22 @@
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: #0a0a0a;
+  color: white;
+}
+:root {
+  --text-primary: #a1a1a1;
+  --text-secondary: #737373;
+  --color-orange: #ff6900;
+  --color-white: #fff;
+  --border: 1px solid #f973164d;
+  --background: #f973161a;
+}
+::selection {
+  color: #fff;
+  background-color: var(--color-orange);
+}
+
+
+
+
+
